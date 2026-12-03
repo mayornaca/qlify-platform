@@ -7,7 +7,7 @@
         "build": "vite build"
     },
     "devDependencies": {
-        "@tailwindcss/postcss": "4.1.10",
+        "@tailwindcss/postcss": "4.3.5",
         "@vitejs/plugin-vue": "5.2.4",
         "axios": "1.9.0",
         "laravel-echo": "2.1.5",
